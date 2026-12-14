@@ -89,32 +89,13 @@ a {
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
-  color: var(--ink);
+  flex: 0 0 auto;
 }
 
-.brand-mark__symbol {
-  display: grid;
-  width: 2.4rem;
-  height: 2.4rem;
-  place-items: center;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 1.55rem;
-  line-height: 1;
-}
-
-.brand-mark__wording {
-  display: grid;
-  gap: 0.12rem;
-  font-size: 0.57rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-}
-
-.brand-mark--inverse {
-  color: var(--soft-white);
+.brand-mark__image {
+  display: block;
+  width: clamp(9.5rem, 17vw, 13.5rem);
+  height: auto;
 }
 
 .site-header__nav {
@@ -212,13 +193,8 @@ a {
   padding-bottom: 0.9rem;
 }
 
-.cinematic-home .brand-mark {
-  color: var(--home-warm-ivory);
-}
-
-.cinematic-home .brand-mark__symbol {
-  border-color: color-mix(in srgb, var(--home-champagne-gold) 80%, transparent);
-  color: var(--home-champagne-gold);
+.cinematic-home .brand-mark__image {
+  width: clamp(12rem, 20vw, 15rem);
 }
 
 .cinematic-home__tagline {
@@ -898,6 +874,14 @@ a {
     letter-spacing: 0.08em;
   }
 
+  .brand-mark__image {
+    width: clamp(9rem, 26vw, 11rem);
+  }
+
+  .cinematic-home .brand-mark__image {
+    width: clamp(8rem, 32vw, 9.5rem);
+  }
+
   .cinematic-home {
     height: auto;
     min-height: 100svh;
@@ -989,14 +973,12 @@ a {
     padding-block: 0.8rem;
   }
 
-  .brand-mark__symbol {
-    width: 2rem;
-    height: 2rem;
-    font-size: 1.3rem;
+  .brand-mark__image {
+    width: 9rem;
   }
 
-  .brand-mark__wording {
-    font-size: 0.48rem;
+  .cinematic-home .brand-mark__image {
+    width: clamp(7.5rem, 33vw, 8.75rem);
   }
 
   .site-header__nav {

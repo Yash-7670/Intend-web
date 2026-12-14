@@ -40,7 +40,7 @@ export function ExperienceSelector() {
   return (
     <main className="cinematic-home" id="top">
       <header className="cinematic-home__header">
-        <BrandMark linked={false} />
+        <BrandMark inverse linked={false} />
         <h1 className="cinematic-home__tagline">
           The Extraordinary,
           <br />
