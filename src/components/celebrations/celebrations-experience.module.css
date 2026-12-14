@@ -1,0 +1,725 @@
+.page {
+  overflow: hidden;
+  background: var(--celebrations-warm-ivory);
+  color: var(--celebrations-wine-shadow);
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: clamp(39rem, 78svh, 57rem);
+  align-items: end;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--celebrations-wine-shadow);
+  color: var(--celebrations-warm-ivory);
+}
+
+.heroMedia {
+  position: absolute;
+  z-index: -2;
+  inset: -1rem 0;
+  overflow: hidden;
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: center 54%;
+  filter: saturate(0.78);
+}
+
+.heroShade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(48, 23, 32, 0.8) 0%, rgba(48, 23, 32, 0.42) 48%, rgba(48, 23, 32, 0.05) 100%),
+    linear-gradient(0deg, rgba(48, 23, 32, 0.76) 0%, transparent 62%);
+}
+
+.heroContent {
+  display: flex;
+  width: 100%;
+  min-height: inherit;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(3.5rem, 8vw, 8rem) var(--layout-gutter) clamp(2rem, 4vw, 3.5rem);
+}
+
+.heroCopy {
+  max-width: 67rem;
+  margin-block: auto;
+  padding-block: 4rem;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+  color: var(--celebrations-antique-gold);
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.61rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  max-width: 13ch;
+  margin: clamp(1.3rem, 3vw, 2.4rem) 0 0;
+  font-family: var(--type-luxury), Georgia, serif;
+  font-size: clamp(4.2rem, 9.5vw, 9.2rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.86;
+  text-wrap: balance;
+}
+
+.heroIntro {
+  max-width: 44rem;
+  margin: clamp(1.7rem, 3vw, 2.5rem) 0 0;
+  color: rgba(247, 241, 232, 0.84);
+  font-size: clamp(0.9rem, 1.12vw, 1.03rem);
+  line-height: 1.9;
+}
+
+.heroIndex {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid rgba(197, 161, 108, 0.55);
+  padding-top: 1rem;
+  color: rgba(247, 241, 232, 0.72);
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.heroLine {
+  position: absolute;
+  top: 0;
+  right: var(--layout-gutter);
+  width: 1px;
+  height: 18%;
+  background: var(--celebrations-antique-gold);
+  opacity: 0.76;
+}
+
+.introduction {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.62fr) minmax(0, 1.38fr);
+  gap: clamp(2rem, 8vw, 9rem);
+  padding: clamp(5rem, 10vw, 10rem) var(--layout-gutter);
+  background: var(--celebrations-warm-ivory);
+  color: var(--celebrations-wine-shadow);
+}
+
+.introductionLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.introductionLabel .eyebrow,
+.portfolioHeader .eyebrow {
+  color: #806349;
+}
+
+.sectionNumber {
+  color: #6a5654;
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.introductionCopy {
+  max-width: 64rem;
+}
+
+.introductionTitle {
+  max-width: 14ch;
+  margin: 0;
+  font-family: var(--type-luxury), Georgia, serif;
+  font-size: clamp(3.2rem, 6.4vw, 6.8rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+  text-wrap: balance;
+}
+
+.introductionCopy > p {
+  max-width: 40rem;
+  margin: 1.7rem 0 0;
+  color: #6a5654;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.services {
+  background: var(--celebrations-royal-burgundy);
+}
+
+.service {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(18rem, 0.92fr);
+  align-items: center;
+  gap: clamp(2.5rem, 8vw, 8rem);
+  padding: clamp(4.5rem, 9vw, 9rem) var(--layout-gutter);
+}
+
+.serviceReverse {
+  grid-template-columns: minmax(18rem, 0.92fr) minmax(0, 1.08fr);
+}
+
+.serviceDark {
+  background: var(--celebrations-royal-burgundy);
+  color: var(--celebrations-warm-ivory);
+}
+
+.serviceLight {
+  background: #f0e8dd;
+  color: var(--celebrations-wine-shadow);
+}
+
+.serviceVisual {
+  position: relative;
+  display: grid;
+  min-height: clamp(22rem, 41vw, 37rem);
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--celebrations-wine-shadow);
+  color: var(--celebrations-antique-gold);
+}
+
+.serviceVisual::before,
+.serviceVisual::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+}
+
+.serviceVisual::before {
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(48, 23, 32, 0.03) 42%,
+    rgba(48, 23, 32, 0.62) 100%
+  );
+}
+
+.serviceVisual::after {
+  content: none;
+}
+
+.serviceImage {
+  z-index: -2;
+  object-fit: cover;
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.serviceVisual:hover .serviceImage {
+  transform: scale(1.045);
+}
+
+.visualFrame {
+  position: absolute;
+  inset: 14% 20%;
+  border-right: 1px solid rgba(247, 241, 232, 0.2);
+  border-left: 1px solid rgba(247, 241, 232, 0.2);
+}
+
+.visualNumber {
+  position: absolute;
+  top: 1rem;
+  left: 1.2rem;
+  color: currentColor;
+  font-family: var(--type-editorial), Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1;
+  opacity: 0.76;
+}
+
+.visualCaption {
+  position: absolute;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  left: 1.2rem;
+  border-top: 1px solid currentColor;
+  padding-top: 0.8rem;
+  color: currentColor;
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.serviceCopy {
+  max-width: 37rem;
+}
+
+.serviceCopy .eyebrow {
+  color: var(--celebrations-antique-gold);
+}
+
+.serviceLight .serviceCopy .eyebrow {
+  color: #806349;
+}
+
+.serviceTitle {
+  margin: clamp(1.4rem, 2.6vw, 2.3rem) 0 0;
+  font-family: var(--type-luxury), Georgia, serif;
+  font-size: clamp(3.1rem, 5.2vw, 5.6rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.94;
+  text-wrap: balance;
+}
+
+.serviceIntro {
+  max-width: 28rem;
+  margin: 1.6rem 0 0;
+  color: rgba(247, 241, 232, 0.78);
+  font-size: 0.85rem;
+  line-height: 1.85;
+}
+
+.serviceLight .serviceIntro {
+  color: #6a5654;
+}
+
+.serviceRule {
+  display: block;
+  width: 3.5rem;
+  height: 1px;
+  margin-top: 2rem;
+  background: var(--celebrations-antique-gold);
+}
+
+.serviceLight .serviceRule {
+  background: #a77c74;
+}
+
+.serviceReverse .serviceVisual {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.serviceReverse .serviceCopy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.portfolio {
+  padding: clamp(5rem, 10vw, 10rem) var(--layout-gutter);
+  background: var(--celebrations-warm-ivory);
+  color: var(--celebrations-wine-shadow);
+}
+
+.portfolioHeader {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.portfolioTitle {
+  margin: 1.1rem 0 0;
+  font-family: var(--type-editorial), Georgia, serif;
+  font-size: clamp(3.5rem, 7vw, 7rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.9;
+}
+
+.portfolioIntro {
+  max-width: 22rem;
+  margin: 0 0 0.2rem;
+  color: #6a5654;
+  font-size: 0.76rem;
+  line-height: 1.8;
+}
+
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: start;
+  column-gap: clamp(0.8rem, 2vw, 1.8rem);
+}
+
+.portfolioItem {
+  min-width: 0;
+}
+
+.portfolioItem:nth-child(1) {
+  grid-column: 1 / span 5;
+}
+
+.portfolioItem:nth-child(2) {
+  grid-column: 7 / span 6;
+  margin-top: clamp(4rem, 9vw, 9rem);
+}
+
+.portfolioItem:nth-child(3) {
+  grid-column: 3 / span 6;
+  margin-top: clamp(2rem, 5vw, 5rem);
+}
+
+.portfolioFigure {
+  margin: 0;
+}
+
+.portfolioArt {
+  position: relative;
+  display: grid;
+  min-height: clamp(21rem, 37vw, 36rem);
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--celebrations-royal-burgundy);
+  color: var(--celebrations-antique-gold);
+}
+
+.portfolioArt::before,
+.portfolioArt::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+}
+
+.portfolioArt::before {
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(48, 23, 32, 0.02) 48%,
+    rgba(48, 23, 32, 0.54) 100%
+  );
+}
+
+.portfolioArt::after {
+  content: none;
+}
+
+.portfolioImage {
+  z-index: -2;
+  object-fit: cover;
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portfolioArt:hover .portfolioImage {
+  transform: scale(1.045);
+}
+
+.portfolioIndex {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  color: currentColor;
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.portfolioCaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(48, 23, 32, 0.22);
+  padding: 1rem 0;
+  color: var(--celebrations-wine-shadow);
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.portfolioCaption svg {
+  flex: 0 0 auto;
+  color: #806349;
+}
+
+.credibility {
+  display: grid;
+  grid-template-columns: minmax(15rem, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(3rem, 8vw, 8rem);
+  padding: clamp(5rem, 10vw, 10rem) var(--layout-gutter);
+  background: var(--celebrations-wine-shadow);
+  color: var(--celebrations-warm-ivory);
+}
+
+.credibilityHeading .eyebrow {
+  color: var(--celebrations-antique-gold);
+}
+
+.credibilityTitle {
+  max-width: 10ch;
+  margin: 1.6rem 0 0;
+  font-family: var(--type-luxury), Georgia, serif;
+  font-size: clamp(3.3rem, 5.7vw, 6.2rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+}
+
+.credibilityFacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: end;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.credibilityFact {
+  display: flex;
+  min-height: 12rem;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 1px solid rgba(197, 161, 108, 0.58);
+  padding-top: 1.3rem;
+}
+
+.factValue {
+  color: var(--celebrations-antique-gold);
+  font-family: var(--type-editorial), Georgia, serif;
+  font-size: clamp(3rem, 5vw, 5.3rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.factLabel {
+  max-width: 16rem;
+  color: rgba(247, 241, 232, 0.76);
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+.inquiry {
+  position: relative;
+  display: flex;
+  min-height: 34rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  overflow: hidden;
+  padding: clamp(5rem, 10vw, 10rem) var(--layout-gutter);
+  background: var(--celebrations-royal-burgundy);
+  color: var(--celebrations-warm-ivory);
+}
+
+.inquiryContent {
+  max-width: 68rem;
+}
+
+.inquiryContent .eyebrow {
+  color: var(--celebrations-antique-gold);
+}
+
+.inquiryTitle {
+  margin: 1.4rem 0 2.4rem;
+  font-family: var(--type-luxury), Georgia, serif;
+  font-size: clamp(3.8rem, 8vw, 8rem);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  text-wrap: balance;
+}
+
+.inquiryLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--celebrations-antique-gold);
+  padding: 0.85rem 0.1rem;
+  color: var(--celebrations-warm-ivory);
+  font-family: var(--type-heading), sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition:
+    color 240ms ease,
+    gap 400ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.inquiryLink svg {
+  transition: transform 280ms var(--ease-editorial);
+}
+
+.inquiryLink:hover {
+  gap: 1.4rem;
+  color: var(--celebrations-antique-gold);
+}
+
+.inquiryLink:hover svg,
+.inquiryLink:focus-visible svg {
+  transform: translate(2px, -2px);
+}
+
+.inquiryLink:focus-visible {
+  outline: 2px solid var(--celebrations-antique-gold);
+  outline-offset: 5px;
+}
+
+.inquiryMark {
+  flex: 0 0 auto;
+  color: var(--celebrations-antique-gold);
+  opacity: 0.76;
+}
+
+@media (max-width: 900px) {
+  .service,
+  .serviceReverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 2rem;
+  }
+
+  .serviceVisual {
+    min-height: 26rem;
+  }
+
+  .serviceTitle {
+    font-size: clamp(2.8rem, 5.6vw, 4.6rem);
+  }
+
+  .credibility {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .credibilityTitle {
+    max-width: 14ch;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero {
+    min-height: min(52rem, 82svh);
+  }
+
+  .heroShade {
+    background:
+      linear-gradient(90deg, rgba(48, 23, 32, 0.7), rgba(48, 23, 32, 0.25)),
+      linear-gradient(0deg, rgba(48, 23, 32, 0.82) 0%, transparent 76%);
+  }
+
+  .heroTitle {
+    font-size: clamp(3.8rem, 13vw, 6.2rem);
+  }
+
+  .heroIntro {
+    max-width: 33rem;
+  }
+
+  .introduction {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .introductionLabel {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .introductionTitle {
+    font-size: clamp(3.1rem, 11vw, 5rem);
+  }
+
+  .service,
+  .serviceReverse {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .serviceVisual,
+  .serviceReverse .serviceVisual {
+    min-height: clamp(20rem, 72vw, 28rem);
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .serviceCopy,
+  .serviceReverse .serviceCopy {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .serviceTitle {
+    max-width: 12ch;
+    font-size: clamp(3.1rem, 11vw, 4.9rem);
+  }
+
+  .portfolioHeader {
+    align-items: start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .portfolioGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .portfolioItem:nth-child(n) {
+    grid-column: 1;
+    margin-top: 0;
+  }
+
+  .portfolioArt {
+    min-height: clamp(22rem, 86vw, 34rem);
+  }
+
+  .credibilityFacts {
+    grid-template-columns: 1fr;
+  }
+
+  .credibilityFact {
+    min-height: 10rem;
+  }
+
+  .inquiry {
+    min-height: 30rem;
+  }
+
+  .inquiryTitle {
+    font-size: clamp(3.5rem, 12.5vw, 5.8rem);
+  }
+
+  .inquiryMark {
+    position: absolute;
+    right: var(--layout-gutter);
+    bottom: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .serviceImage,
+  .portfolioImage,
+  .inquiryLink {
+    transition: none;
+  }
+
+  .serviceVisual:hover .serviceImage,
+  .portfolioArt:hover .portfolioImage {
+    transform: none;
+  }
+
+  .inquiryLink:hover {
+    gap: 1rem;
+  }
+
+  .inquiryLink:hover svg,
+  .inquiryLink:focus-visible svg {
+    transform: none;
+  }
+}

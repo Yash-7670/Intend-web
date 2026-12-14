@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" fill="none" viewBox="0 0 1200 1400">
+  <defs>
+    <linearGradient id="background" x1="120" x2="1090" y1="130" y2="1370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64756A"/>
+      <stop offset=".48" stop-color="#263D35"/>
+      <stop offset="1" stop-color="#152721"/>
+    </linearGradient>
+    <linearGradient id="light" x1="411" x2="776" y1="145" y2="1002" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D1A8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#D2AA77" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="table" x1="225" x2="982" y1="835" y2="1248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AF815D"/>
+      <stop offset="1" stop-color="#47372D"/>
+    </linearGradient>
+    <pattern id="grain" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M0 10h64M0 40h64" stroke="#F0E7D7" stroke-opacity=".055"/>
+      <circle cx="10" cy="27" r="1" fill="#F0E7D7" fill-opacity=".12"/>
+      <circle cx="48" cy="55" r="1" fill="#F0E7D7" fill-opacity=".1"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v1400H0z"/>
+  <path fill="url(#light)" d="M269 0h603v901H269z"/>
+  <path d="M337 0v798m527-798v798M0 814h1200" stroke="#F2E6D0" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M398 0v736m404-736v736" stroke="#F2E6D0" stroke-opacity=".12"/>
+  <path d="M0 250h1200M0 493h1200" stroke="#F2E6D0" stroke-opacity=".09"/>
+  <path d="M0 1047c192-93 387-128 600-99 198 27 399 9 600-72v524H0z" fill="#1B2B25"/>
+  <path d="m219 1020 390-101 369 107-386 122-373-128Z" fill="url(#table)"/>
+  <path d="m219 1020 373 128v191l-373-127v-192Zm759 106-386 122v191l386-124v-189Z" fill="#3C352E"/>
+  <path d="m345 1045 263-69 248 72-259 79-252-82Z" stroke="#E8CF9E" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M415 1046v37m105-72v47m105-67v47m105-22v39m-208 13v28m103-44v35m103-49v34" stroke="#E9DCC6" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M172 809h75v199h-75zM950 795h75v195h-75z" fill="#C5A675" fill-opacity=".45"/>
+  <path d="M600 130V0" stroke="#F0D8AD" stroke-width="3" stroke-opacity=".75"/>
+  <circle cx="600" cy="154" r="31" fill="#D9B784" fill-opacity=".78"/>
+  <circle cx="600" cy="154" r="94" fill="#D9B784" fill-opacity=".1"/>
+  <path fill="url(#grain)" d="M0 0h1200v1400H0z"/>
+</svg>

@@ -1,0 +1,181 @@
+:root {
+  color-scheme: dark;
+
+  --home-obsidian-black: #101010;
+  --home-carbon-black: #191919;
+  --home-champagne-gold: #c6a675;
+  --home-warm-ivory: #f4f0e8;
+  --home-ash-grey: #92908b;
+
+  --corporate-midnight-navy: #101c2b;
+  --corporate-deep-slate: #1c2b3a;
+  --corporate-champagne-gold: #c1a06b;
+  --corporate-pearl-white: #f3f1eb;
+  --corporate-platinum-grey: #aeb5bb;
+  --corporate-muted-blue: #536779;
+
+  --celebrations-royal-burgundy: #421d2b;
+  --celebrations-wine-shadow: #301720;
+  --celebrations-antique-gold: #c5a16c;
+  --celebrations-warm-ivory: #f7f1e8;
+  --celebrations-dusty-rose: #b58d91;
+  --celebrations-champagne-beige: #e5d5be;
+
+  --surface-page: var(--home-obsidian-black);
+  --surface-raised: var(--home-carbon-black);
+  --ink: var(--home-warm-ivory);
+  --muted-ink: var(--home-ash-grey);
+  --accent-primary: var(--home-champagne-gold);
+  --accent-secondary: var(--home-ash-grey);
+  --accent-decorative: var(--home-champagne-gold);
+  --focus-color: var(--home-champagne-gold);
+  --border-subtle: rgba(244, 240, 232, 0.16);
+  --border-strong: rgba(244, 240, 232, 0.34);
+
+  --paper: var(--surface-page);
+  --paper-deep: var(--surface-raised);
+  --forest: var(--surface-raised);
+  --forest-deep: var(--surface-page);
+  --copper: var(--accent-secondary);
+  --gold: var(--accent-primary);
+  --line: var(--border-subtle);
+  --soft-white: var(--ink);
+
+  --type-luxury: var(--font-cormorant);
+  --type-editorial: var(--font-cormorant);
+  --type-heading: var(--font-manrope);
+  --type-body: var(--font-dm-sans);
+  --font-display: var(--type-luxury);
+  --font-sans: var(--type-body);
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-display: clamp(3rem, 7vw, 7rem);
+
+  --leading-tight: 1.05;
+  --leading-heading: 1.2;
+  --leading-body: 1.7;
+  --tracking-tight: -0.035em;
+  --tracking-copy: 0.01em;
+  --tracking-label: 0.16em;
+
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --layout-gutter: clamp(1.25rem, 5.2vw, 5.5rem);
+  --layout-content: 90rem;
+  --layout-copy: 42rem;
+
+  --border-hairline: 1px;
+  --border-focus: 2px;
+  --radius-none: 0;
+  --radius-control: 9999px;
+  --shadow-none: none;
+
+  --motion-fast: 160ms;
+  --motion-standard: 280ms;
+  --motion-cinematic: 700ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.branch-shell--corporate {
+  color-scheme: dark;
+  --surface-page: var(--corporate-midnight-navy);
+  --surface-raised: var(--corporate-deep-slate);
+  --ink: var(--corporate-pearl-white);
+  --muted-ink: var(--corporate-platinum-grey);
+  --accent-primary: var(--corporate-champagne-gold);
+  --accent-secondary: var(--corporate-platinum-grey);
+  --accent-decorative: var(--corporate-muted-blue);
+  --focus-color: var(--corporate-champagne-gold);
+  --border-subtle: rgba(174, 181, 187, 0.2);
+  --border-strong: rgba(174, 181, 187, 0.4);
+
+  --paper: var(--surface-page);
+  --paper-deep: var(--surface-raised);
+  --forest: var(--surface-raised);
+  --forest-deep: var(--surface-page);
+  --copper: var(--accent-secondary);
+  --gold: var(--accent-primary);
+  --line: var(--border-subtle);
+  --soft-white: var(--ink);
+}
+
+.branch-shell--celebrations {
+  color-scheme: light;
+  --type-editorial: var(--font-bodoni);
+  --surface-page: var(--celebrations-warm-ivory);
+  --surface-raised: var(--celebrations-wine-shadow);
+  --ink: var(--celebrations-wine-shadow);
+  --muted-ink: var(--celebrations-royal-burgundy);
+  --accent-primary: var(--celebrations-antique-gold);
+  --accent-secondary: var(--celebrations-royal-burgundy);
+  --accent-decorative: var(--celebrations-dusty-rose);
+  --focus-color: var(--celebrations-royal-burgundy);
+  --border-subtle: rgba(48, 23, 32, 0.18);
+  --border-strong: rgba(48, 23, 32, 0.36);
+
+  --paper: var(--surface-page);
+  --paper-deep: var(--surface-raised);
+  --forest: var(--surface-raised);
+  --forest-deep: var(--celebrations-royal-burgundy);
+  --copper: var(--accent-secondary);
+  --gold: var(--accent-primary);
+  --line: var(--border-subtle);
+  --soft-white: var(--surface-page);
+}
+
+@theme inline {
+  --color-home-obsidian-black: var(--home-obsidian-black);
+  --color-home-carbon-black: var(--home-carbon-black);
+  --color-home-champagne-gold: var(--home-champagne-gold);
+  --color-home-warm-ivory: var(--home-warm-ivory);
+  --color-home-ash-grey: var(--home-ash-grey);
+  --color-corporate-midnight-navy: var(--corporate-midnight-navy);
+  --color-corporate-deep-slate: var(--corporate-deep-slate);
+  --color-corporate-champagne-gold: var(--corporate-champagne-gold);
+  --color-corporate-pearl-white: var(--corporate-pearl-white);
+  --color-corporate-platinum-grey: var(--corporate-platinum-grey);
+  --color-corporate-muted-blue: var(--corporate-muted-blue);
+  --color-celebrations-royal-burgundy: var(--celebrations-royal-burgundy);
+  --color-celebrations-wine-shadow: var(--celebrations-wine-shadow);
+  --color-celebrations-antique-gold: var(--celebrations-antique-gold);
+  --color-celebrations-warm-ivory: var(--celebrations-warm-ivory);
+  --color-celebrations-dusty-rose: var(--celebrations-dusty-rose);
+  --color-celebrations-champagne-beige: var(--celebrations-champagne-beige);
+
+  --color-surface: var(--surface-page);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink: var(--ink);
+  --color-muted-ink: var(--muted-ink);
+  --color-accent: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-decorative: var(--accent-decorative);
+  --color-border-subtle: var(--border-subtle);
+
+  --font-luxury: var(--type-luxury);
+  --font-editorial: var(--type-editorial);
+  --font-heading: var(--type-heading);
+  --font-body: var(--type-body);
+
+  --breakpoint-xs: 30rem;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+}
